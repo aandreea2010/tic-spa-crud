@@ -1,3 +1,7 @@
 node_modules
 .env
 dist
+
+# Firebase Admin SDK private key (NU se urcă pe GitHub)
+server/secret/
+server/secret/serviceAccountKey.json
